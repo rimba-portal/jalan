@@ -8,7 +8,7 @@ use Rimba\Flow\Actions\CompleteWorkflow;
 use Rimba\Flow\Actions\ExecuteTransition;
 use Rimba\Flow\Models\WorkflowNodeInstance;
 
-final class WorkflowEngine
+final readonly class WorkflowEngine
 {
     public function __construct(
         private TransitionEvaluator $transitionEvaluator,
